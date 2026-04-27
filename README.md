@@ -64,7 +64,7 @@ This project uses GitHub for version control. Changes to files are tracked throu
 
 ## Author
 
-Student ID: [Your SID]
-Name: [Your Name]
+Student ID: s5026013
+Name: Yuanbo Zhao
 
 ---
